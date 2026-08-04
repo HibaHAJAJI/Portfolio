@@ -19,7 +19,7 @@ export default function Languages() {
                 <h3 className="mt-4 font-display text-lg font-semibold text-zinc-100">
                   {lang.language}
                 </h3>
-                <span className="mt-2 rounded-full border border-accent-400/25 bg-accent-500/10 px-3 py-1 text-xs font-medium text-accent-300">
+                <span className="mt-2 rounded-full border border-accent-400/30 bg-accent-500/15 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-pink-200/95 shadow-[0_0_0_1px_rgba(255,255,255,0.03)]">
                   {lang.level}
                 </span>
               </div>

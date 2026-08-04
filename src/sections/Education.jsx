@@ -31,11 +31,11 @@ export default function Education() {
 
                   <div className="flex-1 rounded-2xl border border-edge bg-panel p-6 transition-all duration-300 hover:border-accent-400/40">
                     <div className="flex flex-wrap items-center gap-3">
-                      <span className="rounded-lg border border-accent-400/25 bg-accent-500/10 px-3 py-1 font-mono text-xs font-medium text-accent-300">
+                      <span className="rounded-lg border border-accent-400/30 bg-accent-500/15 px-3 py-1 font-mono text-xs font-semibold tracking-wide text-pink-200/95 shadow-[0_0_0_1px_rgba(255,255,255,0.03)]">
                         {entry.period}
                       </span>
                       {entry.current && (
-                        <span className="rounded-full bg-accent-500/15 px-2.5 py-0.5 text-[11px] font-medium text-accent-300">
+                        <span className="rounded-full border border-accent-400/30 bg-accent-500/15 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-pink-200/95 shadow-[0_0_0_1px_rgba(255,255,255,0.03)]">
                           En cours
                         </span>
                       )}
