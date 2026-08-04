@@ -4,6 +4,7 @@ import { FaGithub, FaLinkedinIn } from "react-icons/fa6";
 import Button from "./Button";
 import Terminal from "./Terminal";
 import { PROFILE } from "../data/profile";
+import cv from "../data/cv/Hiba-Hajaji-CV.pdf";
 
 export default function Hero() {
   return (
@@ -56,10 +57,14 @@ export default function Hero() {
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
               Voir mes projets
             </Button>
-            <Button href={PROFILE.cvUrl} size="lg" variant="secondary">
+            <a
+              href={cv}
+              download="Hiba-Hajaji-CV.pdf"
+              className="inline-flex items-center justify-center gap-2 rounded-xl font-medium transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-400/70 focus-visible:ring-offset-2 focus-visible:ring-offset-ink disabled:opacity-50 border border-edge bg-panel text-zinc-100 hover:border-accent-400/50 hover:text-accent-300 hover:bg-panel-2 hover:-translate-y-0.5 px-6 py-3 text-[15px]"
+            >
               <Download className="h-4 w-4" aria-hidden="true" />
               Télécharger mon CV
-            </Button>
+            </a>
             <Button href="#contact" size="lg" variant="ghost">
               <Send className="h-4 w-4" aria-hidden="true" />
               Me contacter

@@ -1,12 +1,4 @@
-/**
- * Identité et coordonnées.
- *
- * ⚠️ PLACEHOLDERS — remplacer avant publication :
- *  - email    : votre adresse e-mail réelle
- *  - github   : votre profil GitHub
- *  - linkedin : votre profil LinkedIn
- *  - cvUrl    : l'URL publique de votre CV (PDF)
- */
+
 
 export const PROFILE = {
   name: "Hiba HAJAJI",
@@ -18,10 +10,10 @@ export const PROFILE = {
   location: "Beni Mellal, Maroc",
   phone: "+212 690508334",
   phoneHref: "tel:+212690508334",
-  email: "email@exemple.com",
+  email: "hajajihiba785@gmail.com",
   emailHref: "mailto:email@exemple.com",
-  github: "#",
-  linkedin: "#",
+  github: "https://github.com/HibaHAJAJI",
+  linkedin: "https://www.linkedin.com/in/hiba-hajaji-0259a53b7/",
   cvUrl: "#",
   status: "Disponible pour un stage de pré-embauche ou un premier emploi",
   about:
