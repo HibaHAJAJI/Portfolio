@@ -127,7 +127,7 @@ export default function About() {
                 </div>
               </div>
 
-              <div className="rounded-2xl border border-accent-400/25 bg-accent-500/[0.06] p-6">
+              <div className="rounded-2xl border border-accent-400/25 bg-accent-500/6 p-6">
                 <p className="text-sm leading-relaxed text-zinc-700">
                   <span className="font-semibold text-accent-300">Statut : </span>
                   {PROFILE.status}

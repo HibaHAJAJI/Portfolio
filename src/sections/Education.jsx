@@ -17,7 +17,7 @@ export default function Education() {
         <div className="relative mx-auto mt-14 max-w-2xl">
           {/* Ligne verticale */}
           <div
-            className="absolute bottom-4 left-[19px] top-2 w-px bg-gradient-to-b from-accent-500/60 via-edge to-transparent"
+            className="absolute bottom-4 left-[19px] top-2 w-px bg-linear-to-b from-accent-500/60 via-edge to-transparent"
             aria-hidden="true"
           />
 

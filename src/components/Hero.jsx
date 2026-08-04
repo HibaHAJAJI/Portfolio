@@ -13,7 +13,7 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
         <div className="absolute inset-0 bg-grid" />
         <div className="glow-accent absolute -top-40 left-1/2 h-[420px] w-[760px] -translate-x-1/2 rounded-full" />
-        <div className="absolute -right-32 top-1/3 h-72 w-72 rounded-full bg-accent-500/[0.06] blur-3xl" />
+        <div className="absolute -right-32 top-1/3 h-72 w-72 rounded-full bg-accent-500/6 blur-3xl" />
       </div>
 
       <div className="mx-auto grid max-w-6xl items-center gap-16 px-5 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
