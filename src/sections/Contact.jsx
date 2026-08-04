@@ -7,7 +7,7 @@ import Button from "../components/Button";
 import { PROFILE } from "../data/profile";
 
 const inputClasses =
-  "w-full rounded-xl border border-edge bg-ink/70 px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-600 outline-none transition-colors duration-300 focus:border-accent-400/60 focus:ring-2 focus:ring-accent-500/20";
+  "w-full rounded-xl border border-edge bg-panel-2 px-4 py-3 text-sm text-zinc-900 placeholder:text-zinc-500 outline-none transition-colors duration-300 focus:border-accent-400 focus:ring-2 focus:ring-accent-400/20";
 
 export default function Contact() {
   const [sent, setSent] = useState(false);
@@ -32,7 +32,7 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contact" className="py-20 sm:py-28">
+    <section id="contact" className="bg-ink py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <SectionHeading
           index={7}
@@ -46,7 +46,7 @@ export default function Contact() {
           <Reveal>
             <div className="flex h-full flex-col gap-5">
               <div className="rounded-2xl border border-edge bg-panel p-6 sm:p-7">
-                <h3 className="font-display text-lg font-semibold text-white">Mes coordonnées</h3>
+                <h3 className="font-display text-lg font-semibold text-zinc-100">Mes coordonnées</h3>
                 <ul className="mt-5 space-y-5">
                   {contactRows.map((row) => (
                     <li key={row.label} className="flex items-start gap-3">
@@ -54,11 +54,11 @@ export default function Contact() {
                         <row.icon className="h-4 w-4" aria-hidden="true" />
                       </div>
                       <div className="min-w-0">
-                        <p className="text-xs text-zinc-500">{row.label}</p>
+                        <p className="text-xs text-zinc-400">{row.label}</p>
                         {row.href ? (
                           <a
                             href={row.href}
-                            className="block truncate text-sm font-medium text-zinc-200 transition-colors hover:text-accent-300"
+                            className="block truncate text-sm font-medium text-zinc-200 transition-colors hover:text-accent-400"
                           >
                             {row.value}
                           </a>
@@ -72,7 +72,7 @@ export default function Contact() {
               </div>
 
               <div className="rounded-2xl border border-edge bg-panel p-6 sm:p-7">
-                <p className="text-xs font-semibold uppercase tracking-wider text-zinc-500">
+                <p className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
                   Mes réseaux
                 </p>
                 <div className="mt-4 flex gap-3">
@@ -80,7 +80,7 @@ export default function Contact() {
                     href={PROFILE.github}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex h-11 w-11 items-center justify-center rounded-xl border border-edge bg-ink/60 text-zinc-400 transition-all duration-300 hover:-translate-y-0.5 hover:border-accent-400/50 hover:text-white"
+                    className="flex h-11 w-11 items-center justify-center rounded-xl border border-edge bg-panel-2 text-zinc-200 transition-all duration-300 hover:-translate-y-0.5 hover:border-accent-400/50 hover:bg-accent-soft hover:text-accent-400"
                     aria-label="GitHub"
                   >
                     <FaGithub className="h-5 w-5" />
@@ -89,7 +89,7 @@ export default function Contact() {
                     href={PROFILE.linkedin}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex h-11 w-11 items-center justify-center rounded-xl border border-edge bg-ink/60 text-zinc-400 transition-all duration-300 hover:-translate-y-0.5 hover:border-accent-400/50 hover:text-white"
+                    className="flex h-11 w-11 items-center justify-center rounded-xl border border-edge bg-panel-2 text-zinc-200 transition-all duration-300 hover:-translate-y-0.5 hover:border-accent-400/50 hover:bg-accent-soft hover:text-accent-400"
                     aria-label="LinkedIn"
                   >
                     <FaLinkedinIn className="h-5 w-5" />
@@ -157,7 +157,11 @@ export default function Contact() {
               </div>
 
               <div className="mt-6 flex flex-wrap items-center gap-4">
-                <Button type="submit" size="lg">
+                <Button
+                  type="submit"
+                  size="lg"
+                  className="bg-accent-400 text-white hover:bg-accent-500"
+                >
                   <Send className="h-4 w-4" aria-hidden="true" />
                   Envoyer le message
                 </Button>

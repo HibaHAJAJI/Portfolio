@@ -25,7 +25,7 @@ export default function Education() {
             {EDUCATION.map((entry, i) => (
               <Reveal key={entry.title} delay={i * 110}>
                 <li className="relative flex gap-5 sm:gap-6">
-                  <div className="relative z-10 mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-accent-400/30 bg-panel text-accent-400 shadow-lg shadow-black/40">
+                  <div className="relative z-10 mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-accent-400/30 bg-panel text-accent-400 shadow-lg shadow-black/20">
                     <GraduationCap className="h-5 w-5" aria-hidden="true" />
                   </div>
 
@@ -41,11 +41,11 @@ export default function Education() {
                       )}
                     </div>
 
-                    <h3 className="mt-3 font-display text-lg font-semibold leading-snug text-white">
+                    <h3 className="mt-3 font-display text-lg font-semibold leading-snug text-zinc-100">
                       {entry.title}
                     </h3>
-                    <p className="mt-1.5 text-sm text-zinc-400">{entry.school}</p>
-                    <p className="mt-1.5 flex items-center gap-1.5 text-xs text-zinc-500">
+                    <p className="mt-1.5 text-sm text-zinc-500">{entry.school}</p>
+                    <p className="mt-1.5 flex items-center gap-1.5 text-xs text-zinc-400">
                       <MapPin className="h-3.5 w-3.5 text-accent-400" aria-hidden="true" />
                       {entry.location}
                     </p>

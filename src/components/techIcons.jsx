@@ -1,7 +1,4 @@
-/**
- * Correspondance entre les clés techniques (données) et leurs icônes.
- * Les couleurs reprennent l'identité visuelle de chaque technologie.
- */
+
 import {
   SiOpenjdk,
   SiJavascript,
@@ -52,8 +49,8 @@ export const TECH_ICONS = {
   springboot: { Icon: SiSpringboot, color: "#6db33f" },
   springsecurity: { Icon: SiSpringsecurity, color: "#6db33f" },
   hibernate: { Icon: SiHibernate, color: "#9aa7ad" },
-  restapi: { Icon: Globe, color: "#34d399" },
-  mvc: { Icon: Layers, color: "#34d399" },
+  restapi: { Icon: Globe, color: "#e879b9" },
+  mvc: { Icon: Layers, color: "#e879b9" },
   react: { Icon: SiReact, color: "#61dafb" },
   reactrouter: { Icon: SiReactrouter, color: "#ca4245" },
   axios: { Icon: SiAxios, color: "#8b5cf6" },
@@ -69,21 +66,21 @@ export const TECH_ICONS = {
   mockito: { Icon: FlaskConical, color: "#7dd3fc" },
   docker: { Icon: SiDocker, color: "#2496ed" },
   dockercompose: { Icon: SiDocker, color: "#2496ed" },
-  cicd: { Icon: Repeat, color: "#34d399" },
+  cicd: { Icon: Repeat, color: "#e879b9" },
   githubactions: { Icon: SiGithubactions, color: "#2088ff" },
   linux: { Icon: SiLinux, color: "#fcc624" },
   git: { Icon: SiGit, color: "#f05032" },
   github: { Icon: SiGithub, color: "#e6edf3" },
   maven: { Icon: SiApachemaven, color: "#c71a36" },
   mysql: { Icon: SiMysql, color: "#4479a1" },
-  relationnel: { Icon: Database, color: "#34d399" },
+  relationnel: { Icon: Database, color: "#e879b9" },
   redis: { Icon: SiRedis, color: "#dc382d" },
-  caching: { Icon: Zap, color: "#34d399" },
+  caching: { Icon: Zap, color: "#e879b9" },
   flyway: { Icon: SiFlyway, color: "#cc0200" },
   jira: { Icon: SiJira, color: "#2684ff" },
   trello: { Icon: SiTrello, color: "#2684ff" },
-  agiles: { Icon: Users, color: "#34d399" },
+  agiles: { Icon: Users, color: "#e879b9" },
   jwt: { Icon: KeyRound, color: "#f472b6" },
-  mapstruct: { Icon: ArrowRightLeft, color: "#34d399" },
+  mapstruct: { Icon: ArrowRightLeft, color: "#e879b9" },
   json: { Icon: Boxes, color: "#f7df1e" },
 };

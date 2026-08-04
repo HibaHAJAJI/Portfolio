@@ -115,10 +115,7 @@ const FILES = {
   },
 };
 
-/**
- * Fenêtre de terminal stylisée : fenêtre macOS, onglets Java / React,
- * coloration syntaxique et curseur clignotant.
- */
+
 export default function Terminal() {
   const [active, setActive] = useState("java");
   const file = FILES[active];
@@ -129,7 +126,7 @@ export default function Terminal() {
         className="absolute -inset-6 -z-10 rounded-3xl bg-accent-500/10 blur-3xl"
         aria-hidden="true"
       />
-      <div className="overflow-hidden rounded-2xl border border-edge bg-[#0c0e11] shadow-2xl shadow-black/60">
+      <div className="overflow-hidden rounded-2xl border border-edge bg-panel shadow-xl shadow-black/20">
         {/* Barre de titre */}
         <div className="flex items-center gap-2 border-b border-edge bg-panel px-4 py-3">
           <span className="h-3 w-3 rounded-full bg-[#ff5f57]" aria-hidden="true" />
@@ -145,8 +142,8 @@ export default function Terminal() {
                 className={cn(
                   "whitespace-nowrap rounded-md px-3 py-1 font-mono text-xs transition-colors",
                   active === key
-                    ? "bg-[#14171c] text-accent-300"
-                    : "text-zinc-500 hover:text-zinc-300"
+                    ? "bg-panel-2 text-accent-400"
+                    : "text-zinc-500 hover:text-accent-400"
                 )}
               >
                 {f.name}

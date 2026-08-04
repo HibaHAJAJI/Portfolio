@@ -1,9 +1,4 @@
-/**
- * Projets du portfolio.
- *
- * ⚠️ Les liens GitHub sont des placeholders ("#") — remplacer par les vraies
- * URLs de dépôts avant publication.
- */
+
 
 export const PROJECTS = [
   {
@@ -57,9 +52,8 @@ export const PROJECTS = [
       { label: "MapStruct", key: "mapstruct" },
     ],
     links: [
-      // TODO: remplacer les "#" par les URLs des dépôts GitHub
-      { label: "GitHub Backend", href: "#" },
-      { label: "GitHub Frontend", href: "#" },
+      { label: "GitHub Backend", href: "https://github.com/HibaHAJAJI/HealthCare_Backend..git" },
+      { label: "GitHub Frontend", href: "https://github.com/HibaHAJAJI/HealthCare-Frontend.git" },
     ],
   },
   {
@@ -94,8 +88,8 @@ export const PROJECTS = [
       { label: "JSON", key: "json" },
     ],
     links: [
-      // TODO: remplacer le "#" par l'URL du dépôt GitHub
-      { label: "GitHub", href: "#" },
+
+      { label: "GitHub", href: "https://github.com/HibaHAJAJI/Mini-Boutique-React.git" },
     ],
   },
   {
@@ -131,8 +125,7 @@ export const PROJECTS = [
       { label: "MapStruct", key: "mapstruct" },
     ],
     links: [
-      // TODO: remplacer le "#" par l'URL du dépôt GitHub
-      { label: "GitHub", href: "#" },
+      { label: "GitHub", href: "https://github.com/HibaHAJAJI/FleetFlow_Backend.git" },
     ],
   },
 ];

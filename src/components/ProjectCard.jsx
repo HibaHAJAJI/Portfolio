@@ -15,7 +15,7 @@ export default function ProjectCard({ project, index }) {
   return (
     <article
       className={cn(
-        "group relative h-full overflow-hidden rounded-2xl border border-edge bg-panel transition-all duration-300 hover:border-accent-400/40 hover:shadow-2xl hover:shadow-black/50",
+        "group relative h-full overflow-hidden rounded-[20px] border border-edge bg-panel shadow-[0_8px_24px_rgba(15,13,18,0.06)] transition-all duration-300 hover:-translate-y-1 hover:border-accent-400/50 hover:shadow-[0_12px_28px_rgba(193,63,134,0.12)]",
         isFeatured ? "p-6 sm:p-10" : "p-6 sm:p-7"
       )}
     >
@@ -32,29 +32,29 @@ export default function ProjectCard({ project, index }) {
               Projet 0{index + 1}
             </span>
             {isFeatured && (
-              <span className="rounded-full border border-accent-400/30 bg-accent-500/10 px-2.5 py-0.5 text-[11px] font-medium text-accent-300">
+              <span className="rounded-full border border-accent-400/20 bg-accent-500/10 px-2.5 py-0.5 text-[11px] font-medium text-accent-300">
                 Projet phare
               </span>
             )}
           </div>
 
-          <h3 className="mt-3 font-display text-2xl font-semibold text-white sm:text-3xl">
+          <h3 className="mt-3 font-display text-2xl font-semibold text-zinc-100 sm:text-3xl">
             {project.title}
           </h3>
-          <p className="mt-1.5 font-mono text-sm text-accent-400/90">{project.subtitle}</p>
+          <p className="mt-1.5 font-mono text-sm text-accent-400">{project.subtitle}</p>
 
-          <p className="mt-4 max-w-xl leading-relaxed text-zinc-400">{project.description}</p>
+          <p className="mt-4 max-w-xl leading-relaxed text-zinc-500">{project.description}</p>
 
           {project.crud && (
             <div className="mt-6">
-              <p className="text-xs font-semibold uppercase tracking-wider text-zinc-500">
+              <p className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
                 Fonctionnalités CRUD
               </p>
               <div className="mt-2.5 flex flex-wrap gap-2">
                 {project.crud.map((item) => (
                   <span
                     key={item}
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-edge bg-ink/70 px-3 py-1.5 text-[13px] text-zinc-200"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-edge bg-panel-2 px-3 py-1.5 text-[13px] text-zinc-700"
                   >
                     <Database className="h-3.5 w-3.5 text-accent-400" aria-hidden="true" />
                     {item}
@@ -67,13 +67,13 @@ export default function ProjectCard({ project, index }) {
           <div className="mt-6 grid gap-6 sm:grid-cols-2">
             {project.features.map((group) => (
               <div key={group.group}>
-                <h4 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-zinc-500">
+                <h4 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-zinc-400">
                   <span className="h-px w-4 bg-accent-400/60" aria-hidden="true" />
                   {group.group}
                 </h4>
                 <ul className="mt-3 space-y-2">
                   {group.items.map((item) => (
-                    <li key={item} className="flex items-start gap-2.5 text-sm text-zinc-300">
+                    <li key={item} className="flex items-start gap-2.5 text-sm text-zinc-500">
                       <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-400" aria-hidden="true" />
                       {item}
                     </li>
@@ -86,8 +86,8 @@ export default function ProjectCard({ project, index }) {
 
         {/* ── Stack & liens ── */}
         <div className={cn("mt-8 lg:mt-0", isFeatured && "lg:pt-2")}>
-          <div className="rounded-2xl border border-edge bg-ink/50 p-6">
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-zinc-500">
+          <div className="rounded-2xl border border-edge bg-panel-2 p-6">
+            <h4 className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
               Stack technique
             </h4>
             <div className="mt-4 flex flex-wrap gap-2">
@@ -105,6 +105,7 @@ export default function ProjectCard({ project, index }) {
                   size="sm"
                   target="_blank"
                   rel="noreferrer"
+                  className="border border-edge bg-panel-2 text-zinc-700 hover:border-accent-400/50 hover:bg-accent-soft hover:text-accent-400"
                 >
                   <FaGithub className="h-4 w-4" aria-hidden="true" />
                   {link.label}

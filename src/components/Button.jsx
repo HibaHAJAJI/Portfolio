@@ -5,10 +5,10 @@ const base =
 
 const variants = {
   primary:
-    "bg-accent-500 text-zinc-950 shadow-lg shadow-accent-500/20 hover:bg-accent-400 hover:shadow-accent-400/30 hover:-translate-y-0.5",
+    "bg-accent-500 text-[#140d15] shadow-lg shadow-accent-500/20 hover:bg-accent-400 hover:shadow-accent-400/30 hover:-translate-y-0.5",
   secondary:
-    "border border-edge bg-panel text-zinc-100 hover:border-accent-400/50 hover:text-accent-300 hover:bg-panel-2 hover:-translate-y-0.5",
-  ghost: "text-zinc-300 hover:text-accent-300 hover:bg-white/[0.04]",
+    "border border-edge bg-panel text-zinc-900 hover:border-accent-400/50 hover:text-accent-400 hover:bg-panel-2 hover:-translate-y-0.5",
+  ghost: "text-zinc-700 hover:text-accent-400 hover:bg-panel-2",
 };
 
 const sizes = {
